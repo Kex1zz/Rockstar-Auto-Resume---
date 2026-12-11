@@ -21,7 +21,7 @@
 
 1. Скачайте установщик или Portable-версию из раздела [Releases](https://github.com/Kex1zz/Rockstar-Auto-Resume---/releases).
 2. После завершения скачки/установки запустить Rockstar Games Launcher.
-3. Развернуть окно Rockstar Games Launcher и Rockstar Auto-Resume(их не должны перекрывать другие программы, иначе программа не сможет отслеживать состояние кнопок)
+3. Открыть Rockstar Games Launcher (главное — не сворачивать его в трей, перекрывать другими окнами можно) и запустить Rockstar Auto-Resume.
 4. Нажать начать мониторинг.
 5. Пользоваться.
 
