@@ -20,3 +20,5 @@
 1. Скачайте установщик или Portable-версию из раздела [Releases](https://github.com/Kex1zz/Rockstar-Auto-Resume---/releases).
 2. Для установочной версии запустите установщик и следуйте инструкциям.
 3. Для Portable-версии распакуйте архив и запустите программу.
+
+4. ![Rockstar Auto-Resume](https://raw.githubusercontent.com/Kex1zz/Rockstar-Auto-Resume---/main/screenshot)
