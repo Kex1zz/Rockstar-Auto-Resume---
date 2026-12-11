@@ -1,5 +1,7 @@
 # Rockstar Auto-Resume
 
+![Rockstar Auto-Resume](https://raw.githubusercontent.com/Kex1zz/Rockstar-Auto-Resume---/main/screenshot)
+
 Автоматическое возобновление загрузок в Rockstar Games Launcher.
 
 Программа отслеживает состояние загрузки и самостоятельно реагирует на её остановку или возникновение ошибок, пытаясь восстановить процесс.
@@ -21,4 +23,3 @@
 2. Для установочной версии запустите установщик и следуйте инструкциям.
 3. Для Portable-версии распакуйте архив и запустите программу.
 
-4. ![Rockstar Auto-Resume](https://raw.githubusercontent.com/Kex1zz/Rockstar-Auto-Resume---/main/screenshot)
